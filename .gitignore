@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Codex / local tooling
+.codex/
+*.log
+
+# Common editor files
+.vscode/
+.idea/
+
+# OS and build artifacts
+dist/
+build/
+out/
+coverage/
